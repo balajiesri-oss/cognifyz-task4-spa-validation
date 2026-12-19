@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="FormFlow - single-page app with complex form validation, dynamic DOM updates and client-side routing." />
+  <title>FormFlow | Cognifyz Task 4</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="#/"><span class="logo">F</span>FormFlow</a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav id="nav" class="nav">
+        <a href="#/" data-route="/">Home</a>
+        <a href="#/register" data-route="/register">Register</a>
+        <a href="#/users" data-route="/users">Users <span id="navCount" class="count">0</span></a>
+        <a href="#/about" data-route="/about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Client-side router renders the current page into this container -->
+    <div id="view" class="wrap view"></div>
+  </main>
+
+  <footer class="footer">Cognifyz Task 4 &bull; Complex form validation, dynamic DOM &amp; client-side routing</footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <noscript><p style="padding:2rem;text-align:center">This app needs JavaScript to run.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/validators.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
